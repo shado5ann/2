@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مواعيد الرواتب والمكافآت</title>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>مواعيد الرواتب والمكافآت</h1>
+        <p>تعرف على الوقت المتبقي لنزول الرواتب والمكافآت الجامعية</p>
+    </header>
+
+    <main class="container">
+        <!-- قسم رواتب الموظفين الحكوميين -->
+        <section class="card" id="salary-card">
+            <div class="card-header">
+                <h2>رواتب الموظفين الحكوميين</h2>
+                <span class="date-label" id="salary-date">يوم 27 من كل شهر ميلادي</span>
+            </div>
+            <div class="countdown" id="salary-countdown">
+                <div class="time-box">
+                    <span class="number" id="sal-days">00</span>
+                    <span class="text">يوم</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="sal-hours">00</span>
+                    <span class="text">ساعة</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="sal-minutes">00</span>
+                    <span class="text">دقيقة</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="sal-seconds">00</span>
+                    <span class="text">ثانية</span>
+                </div>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="salary-progress"></div>
+            </div>
+        </section>
+
+        <!-- قسم المكافأة الجامعية -->
+        <section class="card" id="stipend-card">
+            <div class="card-header">
+                <h2>المكافأة الجامعية</h2>
+                <span class="date-label" id="stipend-date">يوم 27 من كل شهر ميلادي</span>
+            </div>
+            <div class="countdown" id="stipend-countdown">
+                <div class="time-box">
+                    <span class="number" id="stip-days">00</span>
+                    <span class="text">يوم</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="stip-hours">00</span>
+                    <span class="text">ساعة</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="stip-minutes">00</span>
+                    <span class="text">دقيقة</span>
+                </div>
+                <div class="time-box">
+                    <span class="number" id="stip-seconds">00</span>
+                    <span class="text">ثانية</span>
+                </div>
+            </div>
+            <div class="progress-container">
+                <div class="progress-bar" id="stipend-progress"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>تم الإنشاء لتسهيل معرفة المواعيد</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
